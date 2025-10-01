@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+:root{
+    --White: hsl(0, 0%, 100%);
+    --Slate-300: hsl(212, 45%, 89%);
+    --Slate-500: hsl(216, 15%, 48%);
+    --Slate-900: hsl(218, 44%, 22%);
+}
+
+body{
+    background: var(--Slate-300);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-optical-sizing: auto;
+    font-style: normal;
+}
+
+.qr-card{
+    width: 20%;
+    border-radius: 5%;
+    background-color: var(--White);
+    padding: 16px 16px;
+    box-shadow: 5px 10px 30px rgba(0,0,0,0.09);
+}
+
+.qr-card__img{
+   width: 100%;
+   border-radius: 4%;
+}
+
+.qr-card__title{
+   margin: 20px 8px 20px 8px;
+   color: var(--Slate-900);
+   font-weight: 700;
+   font-size: 20.5px;
+   font-family: "Outfit", sans-serif;
+   text-indent: 4px;
+   line-height: 1.1;
+   text-align: center;
+}
+
+.qr-card__description{
+   margin: 20px 12px 20px 12px;
+   font-size: 15px;
+   color: var(--Slate-500);
+   font-family: "Outfit", sans-serif;
+   text-align: center;
+   text-indent: 7px;
+}
+
+@media (max-width:376px){
+    .qr-card{
+        width: 100%;
+        max-width: 320px;
+    }
+}
+
+@media (min-width: 377px) and (max-width:768px){
+    .qr-card{
+        width: 60%;
+    }
+    
+}
+
+@media (min-width: 1440px){
+    .qr-card{
+        max-width: 320px;
+    }
+}
