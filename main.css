@@ -68,8 +68,3 @@ body{
     
 }
 
-@media (min-width: 1440px){
-    .qr-card{
-        max-width: 320px;
-    }
-}

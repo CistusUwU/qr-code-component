@@ -3,11 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
-
   <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
-
-  <link rel="stylesheet" href="./main.css">
-
+  <!-- <link rel="stylesheet" href="./main.css"> -->
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
@@ -18,13 +16,39 @@
   <style>
     .attribution { font-size: 11px; text-align: center; }
     .attribution a { color: hsl(228, 45%, 44%); }
+    *{
+      margin: 0;
+      padding: 0;
+    }
   </style>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'Slate300':'hsl(212, 45%, 89%)',
+            'Slate500':'hsl(216, 15%, 48%)',
+            'Slate900': 'hsl(218, 44%, 22%)',
+          },
+          fontFamily: {
+            outfit: ['Outfit','sans-serif']
+          },
+          screens: {
+          'xs': '375px',
+          }
+        }
+      }
+    }
+  </script>
 </head>
-<body>
-  <div class="qr-card">
-    <img src="./images/image-qr-code.png" alt="" class="qr-card__img">
-    <h3 class="qr-card__title">Improve your front-end skills by building projects</h3>
-    <p class="qr-card__description">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+<body class="h-screen bg-Slate300 flex items-center justify-center font-outfit">
+  <!-- Card -->
+  <div class="w-[17%] xs:w-[80%] bg-white p-4 rounded-2xl shadow ">
+    <img class ="rounded-lg" src="./images/image-qr-code.png" alt="" class="qr-card__img">
+    <div class="flex flex-col gap-3 text-center p-3.5">
+      <h3 class="text-xl leading-tight font-bold">Improve your front-end skills by building projects</h3>
+      <p class="text-sm font-normal text-Slate500 ">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+    </div>
   </div> 
   <!-- <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>. 
